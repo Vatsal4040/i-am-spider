@@ -1,0 +1,10 @@
+# 04_SIX_REGION_WORLD_BIBLE.md — Detailed Region Identities
+
+| Region | Name & Duration | Visual Palette & Lighting | Primary Hazards & Enemies | Key Set-Piece / Boss |
+| :--- | :--- | :--- | :--- | :--- |
+| **01** | **Cryo-Containment Wing** (35m) | Cold steel-grey (`#6E7B82`), harsh fluorescent overhead tubes, warm amber desk lamps. | Tagged Fire-Ant cable patrols, single Wasp spotlight drone, open cryo-vapor vents. | Escaping Tank 00, crossing the main dissection desk to North Vent 01. |
+| **02** | **Chemical & Centrifuge Lab** (40m) | Slate grey with muted acid-yellow chemical accents (`#B5A642`). | Spinning centrifuge rotors, bubbling glass beakers, slippery chemical spills. | Timing pendulum swings through rotating centrifuge arms using Subject 01's old silk lines. |
+| **03** | **Optics & Dissection Suite** (45m) | High-contrast dark shadow corridors cut by razor-sharp microscope UV beams. | **Specimen V-7 (The Mantis)** stalking across glass slides; fragile petri dishes. | **Mantis Boss Encounter:** Refracting UV microscope beams through water flasks to blind V-7 and drop a bell-jar trap. |
+| **04** | **The Bio-Terrarium Atrium** (45m) | Muted olive-slate mist (`#5B6B64`), overhead sprinkler rain, glass dome panels. | **Subject K-1 (The Lizard)** stalking above; slick wet leaves; cold nitrogen pipes. | **Lizard Boss Chase:** Baiting K-1 into smashing liquid-nitrogen valves to freeze it solid. |
+| **05** | **Central HVAC & Exhaust Shaft** (30m) | Industrial dark iron (`#3B4247`), roaring wind gusts, pulsing red emergency strobes. | Periodic hurricane fan drafts that blow the spider backward unless anchored. | Vertical climb anchoring silk tethers between fan cycles while brood warmth drops rapidly. |
+| **06** | **Skylight Atrium & Roof Ledge** (15m) | Moonlit silver-blue (`#7A8FA6`), rain-streaked glass panes, distant city bokeh. | Cracked glass slopes, heavy raindrops (physics knockback hazards), final Wasp interceptor. | **The Final Slingshot:** Spending your last silk thread to launch the egg sac onto the warm rooftop ledge. |
